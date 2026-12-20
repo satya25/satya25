@@ -1,27 +1,66 @@
 # Satya Prakash Nigam
 
-**Building AIAlchemyHub** — a human-centered practical intelligence platform focused on frameworks, experimentation systems, platform engineering, and adaptive intelligence for the AI era.
+Founder and Principal Architect, SutraWerks, Bengaluru, India.
+Industry 5.0 consulting for EU and Gulf industrial and technology firms.
+Human-in-loop digital twins, airgapped architecture, AI Act / NIS2 / CRA readiness.
 
-30+ years of hands-on enterprise software engineering and solution architecture experience (Microsoft • Yahoo! • Cisco • Novell • Tektronix). Now channeling that depth into open, production-oriented systems and knowledge architectures.
+Industrial AI is automating operators out of accountability.
+EU regulation and worker rights demand the opposite:
+a named human who can see, override, and audit the system.
 
-### Current Focus
-- AIAlchemyHub ecosystem (frameworks, labs, knowledge systems)
-- AI-Native Software Delivery & Platform Engineering
-- Engineering Governance & Developer Experience
-- Agentic systems, Process Intelligence & Digital Twins
-- Clean, lean, and sustainable engineering practices
+## What buyers engage me for
 
-### Selected Work
-- [AIAlchemyHub](https://www.aialchemyhub.in) — Main platform
-- [AI-Alchemy-Hub Organization](https://github.com/AI-Alchemy-Hub) — Open engineering assets & reference implementations
-- Personal open experiments and learning resources (MIT licensed)
+1. Industry 5.0 / AI Act Readiness Audit, 10 business days,
+   EUR 4,500 EU / AED 18,000 Gulf, board readout.
+   Maximum 2 Audits per month.
+2. Human-in-Loop Twin Pilot, 4 weeks, one process,
+   EUR 9,500 / AED 38,000, operator override live on demo.
+3. Fractional Industry 5.0 Architect, maximum 2 clients,
+   EUR 10,000/month / AED 40,000/month, minimum 3 months.
 
-### Connect
-- Platform → [aialchemyhub.in](https://www.aialchemyhub.in)
-- LinkedIn → [spn25](https://www.linkedin.com/in/spn25/)
-- Hugging Face → [Satya25](https://huggingface.co/Satya25)
-- X → [Satya25](https://x.com/Satya25)
+Same rate card worldwide, including India.
+No discount. Reduce scope, never rate.
 
----
+## Proof you can inspect
 
-*Building practical intelligence. One system at a time.*
+- SutraWerks: https://sutrawerks.com
+- Founder profile: https://spnigam.in
+- Reference architectures: https://aialchemyhub.in
+
+Zero trackers, zero CDN, zero marketing cookies.
+Open DevTools and verify.
+
+- Sentio: human-in-loop twin, operator see / override / audit
+- Explico: explainable audit trail for high-risk systems
+- Custodio: zero-trust, airgap-ready pipeline
+
+## Method, proven before AI
+
+30+ years across Microsoft, Yahoo!, Cisco, Novell,
+Tektronix and DataCard Group.
+
+Tektronix IDC: one of a two-member team transforming a
+300+ headcount IDC to ISO 9001:2000 certification readiness.
+Current-state audit, gap analysis, management buy-in,
+bottom-up quality system build. Certified in around
+5-6 quarters, first attempt.
+
+DataCard Group IDC, 2002-2004: headed formally constituted
+QE team, built the team, introduced agile working,
+led Rational over Mercury toolset decision,
+started end-to-end automation.
+
+Audit honestly. Build the function. Decide on evidence.
+Automate end to end. Keep humans accountable.
+
+## Engineering rule
+
+Lean, Clean, Green, Secure, Ethical. Now and always.
+Sovereign, local-first, airgapped systems.
+Deterministic guardrails over autonomy theatre.
+
+## Contact
+
+satya@sutrawerks.com
+Write with your process, operator role, and deadline.
+25-minute fit call. If fit is wrong, I will say so.
